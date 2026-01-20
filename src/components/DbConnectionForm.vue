@@ -4,19 +4,21 @@ import { ref, onMounted, watch } from 'vue'
 const emit = defineEmits(['compare'])
 
 const formData = ref({
-  db1: {
-    host: '',
-    port: '3306',
-    username: '',
-    password: '',
-    database: ''
+  database1: {
+    host: '192.168.2.62',
+    port: '15432',
+    username: 'postgres',
+    password: 'postgres',
+    database: 'dsx_src',
+    db_type: 'postgresql'
   },
-  db2: {
-    host: '',
-    port: '3306',
-    username: '',
-    password: '',
-    database: ''
+  database2: {
+    host: '192.168.2.62',
+    port: '15432',
+    username: 'postgres',
+    password: 'postgres',
+    database: 'dsx_dest',
+    db_type: 'postgresql'
   }
 })
 
@@ -50,23 +52,23 @@ const handleSubmit = () => {
       <div class="form-grid">
         <div class="form-group">
           <label>Host</label>
-          <input v-model="formData.db1.host" type="text" placeholder="127.0.0.1" />
+          <input v-model="formData.database1.host" type="text" placeholder="127.0.0.1" />
         </div>
         <div class="form-group">
           <label>Port</label>
-          <input v-model="formData.db1.port" type="text" placeholder="3306" />
+          <input v-model="formData.database1.port" type="text" placeholder="3306" />
         </div>
         <div class="form-group">
           <label>Username</label>
-          <input v-model="formData.db1.username" type="text" placeholder="root" />
+          <input v-model="formData.database1.username" type="text" placeholder="root" />
         </div>
         <div class="form-group">
           <label>Password</label>
-          <input v-model="formData.db1.password" type="password" placeholder="******" />
+          <input v-model="formData.database1.password" type="password" placeholder="******" />
         </div>
         <div class="form-group full-width">
           <label>Database</label>
-          <input v-model="formData.db1.database" type="text" placeholder="db_name" />
+          <input v-model="formData.database1.database" type="text" placeholder="db_name" />
         </div>
       </div>
     </div>
@@ -80,23 +82,23 @@ const handleSubmit = () => {
       <div class="form-grid">
         <div class="form-group">
           <label>Host</label>
-          <input v-model="formData.db2.host" type="text" placeholder="127.0.0.1" />
+          <input v-model="formData.database2.host" type="text" placeholder="127.0.0.1" />
         </div>
         <div class="form-group">
           <label>Port</label>
-          <input v-model="formData.db2.port" type="text" placeholder="3306" />
+          <input v-model="formData.database2.port" type="text" placeholder="3306" />
         </div>
         <div class="form-group">
           <label>Username</label>
-          <input v-model="formData.db2.username" type="text" placeholder="root" />
+          <input v-model="formData.database2.username" type="text" placeholder="root" />
         </div>
         <div class="form-group">
           <label>Password</label>
-          <input v-model="formData.db2.password" type="password" placeholder="******" />
+          <input v-model="formData.database2.password" type="password" placeholder="******" />
         </div>
         <div class="form-group full-width">
           <label>Database</label>
-          <input v-model="formData.db2.database" type="text" placeholder="db_name" />
+          <input v-model="formData.database2.database" type="text" placeholder="db_name" />
         </div>
       </div>
     </div>

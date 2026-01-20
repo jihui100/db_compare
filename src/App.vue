@@ -15,6 +15,8 @@ const handleCompare = async (formData: any) => {
   error.value = null
   results.value = null
 
+  console.log(formData)
+
   try {
     const response = await axios.post(API_URL, formData)
     if (response.data && response.data.results) {
