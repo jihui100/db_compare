@@ -5,7 +5,7 @@ const emit = defineEmits(['compare'])
 
 const formData = ref({
   database1: {
-    host: '192.168.2.62',
+    host: '192.168.2.113',
     port: '15432',
     username: 'postgres',
     password: 'postgres',
@@ -13,7 +13,7 @@ const formData = ref({
     db_type: 'postgresql'
   },
   database2: {
-    host: '192.168.2.62',
+    host: '192.168.2.113',
     port: '15432',
     username: 'postgres',
     password: 'postgres',
@@ -48,26 +48,26 @@ const handleSubmit = () => {
 <template>
   <div class="connection-form-container">
     <div class="db-section">
-      <h3>Source Database (DB1)</h3>
+      <h3>源数据库 (DB1)</h3>
       <div class="form-grid">
         <div class="form-group">
-          <label>Host</label>
+          <label>主机</label>
           <input v-model="formData.database1.host" type="text" placeholder="127.0.0.1" />
         </div>
         <div class="form-group">
-          <label>Port</label>
+          <label>端口</label>
           <input v-model="formData.database1.port" type="text" placeholder="3306" />
         </div>
         <div class="form-group">
-          <label>Username</label>
+          <label>用户名</label>
           <input v-model="formData.database1.username" type="text" placeholder="root" />
         </div>
         <div class="form-group">
-          <label>Password</label>
+          <label>密码</label>
           <input v-model="formData.database1.password" type="password" placeholder="******" />
         </div>
         <div class="form-group full-width">
-          <label>Database</label>
+          <label>数据库</label>
           <input v-model="formData.database1.database" type="text" placeholder="db_name" />
         </div>
       </div>
@@ -78,33 +78,33 @@ const handleSubmit = () => {
     </div>
 
     <div class="db-section">
-      <h3>Target Database (DB2)</h3>
+      <h3>目标数据库 (DB2)</h3>
       <div class="form-grid">
         <div class="form-group">
-          <label>Host</label>
+          <label>主机</label>
           <input v-model="formData.database2.host" type="text" placeholder="127.0.0.1" />
         </div>
         <div class="form-group">
-          <label>Port</label>
+          <label>端口</label>
           <input v-model="formData.database2.port" type="text" placeholder="3306" />
         </div>
         <div class="form-group">
-          <label>Username</label>
+          <label>用户名</label>
           <input v-model="formData.database2.username" type="text" placeholder="root" />
         </div>
         <div class="form-group">
-          <label>Password</label>
+          <label>密码</label>
           <input v-model="formData.database2.password" type="password" placeholder="******" />
         </div>
         <div class="form-group full-width">
-          <label>Database</label>
+          <label>数据库</label>
           <input v-model="formData.database2.database" type="text" placeholder="db_name" />
         </div>
       </div>
     </div>
 
     <div class="actions">
-      <button @click="handleSubmit" class="compare-btn">Compare Databases</button>
+      <button @click="handleSubmit" class="compare-btn">开始对比</button>
     </div>
   </div>
 </template>

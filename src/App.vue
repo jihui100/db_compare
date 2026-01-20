@@ -43,9 +43,9 @@ const handleCompare = async (formData: any) => {
     <header class="app-header">
       <div class="logo">
         <span class="logo-icon">🔍</span>
-        <h1>DB Compare Pro</h1>
+        <h1>数据库对比工具</h1>
       </div>
-      <p class="subtitle">Compare database structures instantly.</p>
+      <p class="subtitle">对比数据库结构</p>
     </header>
 
     <main>
